@@ -1,0 +1,54 @@
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=Anurag%20Tewary&fontSize=80&animation=fadeIn&fontAlignY=35" />
+</div>
+
+<h1 align="center">Senior Software Engineer & Distributed Systems Architect</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=2563EB&center=true&vCenter=true&width=435&lines=Building+Scalable+Microservices;Architecting+Zero-Knowledge+Provers;Engineering+High-Frequency+Trading+Bots;Mastering+Rust,+Go,+and+Python" alt="Typing SVG" />
+</p>
+
+---
+
+### 🚀 About Me
+- 🔭 I’m currently working on **Advanced Event-Sourced Architectures & AI Pipelines**
+- 🌱 I’m constantly exploring the bleeding edge of **Distributed Ledger Technology & High-Performance Computing**
+- 💬 Ask me about **Go, Rust, Python, and System Design**
+- 📫 How to reach me: **[anu20-g@users.noreply.github.com](mailto:anu20-g@users.noreply.github.com)**
+
+---
+
+### 🛠️ Tech Stack & Arsenal
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=rust,go,python,ts,cpp,c,zig&perline=7" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,kafka,postgres,redis,mongodb&perline=8" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,graphql,linux,vim&perline=7" />
+  </a>
+</p>
+
+---
+
+### 📊 GitHub Metrics
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=anu20-g&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=94A3B8&icon_color=38BDF8" height="192px"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=anu20-g&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" height="192px"/>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anu20-g&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=94A3B8" />
+</div>
+
+---
