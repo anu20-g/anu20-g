@@ -18,7 +18,23 @@
 
 ---
 
+### 🏆 Credentials & Certifications
+
+<div align="center">
+  <img src="https://img.shields.io/badge/AWS-Certified_Solutions_Architect_Professional-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" />
+  <img src="https://img.shields.io/badge/CNCF-Certified_Kubernetes_Administrator_(CKA)-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-Certified_DeveloperAssociate-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+</div>
+<div align="center" style="margin-top: 10px;">
+  <img src="https://img.shields.io/badge/HackerRank-Gold_Badge_Problem_Solving-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white" />
+  <img src="https://img.shields.io/badge/freeCodeCamp-Responsive_Web_Design_Certification-0A0A23?style=for-the-badge&logo=freecodecamp&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microsoft-Certified_Azure_Fundamentals-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white" />
+</div>
+
+---
+
 ### 🛠️ Tech Stack & Arsenal
+
 
 <p align="center">
   <a href="https://skillicons.dev">
