@@ -31,6 +31,21 @@
   <img src="https://img.shields.io/badge/Microsoft-Certified_Azure_Fundamentals-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white" />
 </div>
 
+<br/>
+
+### 🧠 AI & Machine Learning Certifications
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Harvard_University-CS50's_Intro_to_AI_with_Python-A51C30?style=for-the-badge&logo=harvard&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google-Introduction_to_AI-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-Machine_Learning_%26_AI_Fundamentals-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
+</div>
+<div align="center" style="margin-top: 10px;">
+  <img src="https://img.shields.io/badge/IBM-Machine_Learning_with_Python-052FAD?style=for-the-badge&logo=ibm&logoColor=white" />
+  <img src="https://img.shields.io/badge/DataCamp-AI_Fundamentals_Certification-03E860?style=for-the-badge&logo=datacamp&logoColor=white" />
+  <img src="https://img.shields.io/badge/University_of_Helsinki-Elements_of_AI-000000?style=for-the-badge&logo=google-scholar&logoColor=white" />
+</div>
+
 ---
 
 ### 🛠️ Tech Stack & Arsenal
