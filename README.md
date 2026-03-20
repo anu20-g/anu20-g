@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=Anurag%20Tewary&fontSize=80&animation=fadeIn&fontAlignY=35" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=Thadius%20Blakk&fontSize=80&animation=fadeIn&fontAlignY=35" />
 </div>
 
 <h1 align="center">Senior Software Engineer & Distributed Systems Architect</h1>
